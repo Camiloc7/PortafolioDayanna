@@ -1,0 +1,368 @@
+:root {
+  --ink: #171214;
+  --wine: #71364f;
+  --hot: #c92a72;
+  --rose: #dfa5b5;
+  --blush: #faecef;
+  --paper: #fff9f7;
+  --line: rgba(113, 54, 79, 0.16);
+  --shadow: 0 28px 80px rgba(88, 43, 63, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 8%, rgba(223, 165, 181, 0.3), transparent 28%),
+    linear-gradient(180deg, #fff, var(--paper) 18%, var(--blush) 100%);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pdf-portfolio {
+  overflow: hidden;
+  padding: clamp(18px, 4vw, 58px) 0 clamp(40px, 7vw, 96px);
+}
+
+.pdf-page {
+  width: min(1220px, calc(100vw - 32px));
+  margin: 0 auto clamp(24px, 4vw, 54px);
+}
+
+.pdf-page img {
+  border-radius: 0;
+  box-shadow: 0 18px 58px rgba(88, 43, 63, 0.1);
+}
+
+.cover-page img {
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+.contact-cover {
+  position: relative;
+}
+
+.contact-hotspot {
+  position: absolute;
+  z-index: 2;
+  bottom: 13.1%;
+  height: 8.9%;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: rgba(208, 128, 145, 0.98);
+  color: #a51a55;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: clamp(10px, 1.55vw, 30px);
+  font-weight: 900;
+  text-decoration: underline;
+  box-shadow: inset 0 0 0 2px rgba(255, 221, 224, 0.72);
+}
+
+.contact-hotspot:hover {
+  outline: 3px solid rgba(255, 255, 255, 0.65);
+  outline-offset: 3px;
+  filter: brightness(1.06);
+}
+
+.linkedin-hotspot {
+  left: 35.7%;
+  width: 14.4%;
+}
+
+.website-hotspot {
+  left: 77.8%;
+  width: 16.4%;
+}
+
+.email-hotspot {
+  left: 1.4%;
+  width: 29.8%;
+}
+
+.phrase-break {
+  position: relative;
+  overflow: hidden;
+  margin: clamp(42px, 7vw, 96px) 0;
+  padding: clamp(70px, 10vw, 130px) max(22px, calc((100vw - 1180px) / 2 + 32px));
+  background: var(--wine);
+  text-align: center;
+}
+
+.phrase-break.soft {
+  background: #fff;
+}
+
+.phrase-break::before {
+  content: "";
+  position: absolute;
+  right: -12vw;
+  bottom: -20vw;
+  width: 42vw;
+  height: 42vw;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.phrase-break p {
+  position: relative;
+  max-width: 960px;
+  margin: 0 auto;
+  color: white;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(34px, 5.5vw, 78px);
+  line-height: 1.08;
+}
+
+.phrase-break.soft p {
+  color: var(--wine);
+}
+
+.mock-browser,
+.mock-book,
+.mock-poster,
+.mock-device {
+  overflow: hidden;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow);
+}
+
+.mock-browser {
+  padding-top: 0;
+}
+
+.mock-top {
+  display: flex;
+  gap: 7px;
+  margin: 0 -14px 14px;
+  padding: 14px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, #fff4f7, #fff);
+}
+
+.mock-top span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--rose);
+}
+
+.mock-browser img,
+.mock-book img,
+.mock-poster img,
+.mock-device img {
+  border-radius: 18px;
+  box-shadow: none;
+}
+
+.mock-book {
+  background:
+    linear-gradient(90deg, rgba(113, 54, 79, 0.08), transparent 10% 90%, rgba(113, 54, 79, 0.08)),
+    #fff;
+}
+
+.mock-poster {
+  background: linear-gradient(135deg, #fff, #f6e5eb);
+}
+
+.mock-device {
+  background: #181316;
+}
+
+.mock-device img {
+  border: 10px solid #252025;
+}
+
+.pdf-link-sheet {
+  min-height: 72vh;
+  display: grid;
+  align-content: center;
+  gap: 32px;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.22), transparent 28%),
+    linear-gradient(135deg, var(--hot), var(--wine));
+  text-align: center;
+}
+
+.pdf-link-sheet h2 {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #fff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 7vw, 92px);
+  line-height: 0.95;
+}
+
+.pdf-link-sheet p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.5;
+}
+
+.pdf-link-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.pdf-link-list a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  padding: 16px 24px;
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.86);
+  color: var(--wine);
+  font-weight: 900;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .pdf-page {
+    width: calc(100vw - 18px);
+    margin-bottom: 22px;
+  }
+
+  .mock-browser,
+  .mock-book,
+  .mock-poster,
+  .mock-device {
+    padding: 8px;
+    border-radius: 18px;
+  }
+
+  .mock-top {
+    margin: 0 -8px 8px;
+    padding: 10px;
+  }
+
+  .mock-browser img,
+  .mock-book img,
+  .mock-poster img,
+  .mock-device img,
+  .cover-page img {
+    border-radius: 14px;
+  }
+}
+
+@media print {
+  @page {
+    size: 16in 9in;
+    margin: 0;
+  }
+
+  html,
+  body {
+    width: 16in;
+    margin: 0;
+    background: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .pdf-portfolio {
+    padding: 0;
+    overflow: visible;
+  }
+
+  .pdf-page,
+  .phrase-break {
+    width: 16in;
+    height: 9in;
+    margin: 0;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .pdf-page {
+    display: grid;
+    place-items: center;
+  }
+
+  .pdf-page img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    box-shadow: none;
+  }
+
+  .cover-page img,
+  .mock-browser img,
+  .mock-book img,
+  .mock-poster img,
+  .mock-device img {
+    border-radius: 0;
+  }
+
+  .mock-browser,
+  .mock-book,
+  .mock-poster,
+  .mock-device {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: #fff;
+  }
+
+  .mock-top {
+    display: none;
+  }
+
+  .mock-device img {
+    border: 0;
+  }
+
+  .phrase-break {
+    display: grid;
+    place-items: center;
+    padding: 0.8in 1.2in;
+  }
+
+  .pdf-link-sheet {
+    width: 16in;
+    height: 9in;
+    min-height: 9in;
+    margin: 0;
+    padding: 0.8in 1.2in;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .pdf-link-sheet h2 {
+    font-size: 58pt;
+  }
+
+  .pdf-link-sheet p {
+    font-size: 18pt;
+  }
+
+  .phrase-break p {
+    font-size: 52pt;
+  }
+
+  .contact-hotspot {
+    color: transparent;
+    background: transparent;
+    box-shadow: none;
+    text-decoration: none;
+  }
+}

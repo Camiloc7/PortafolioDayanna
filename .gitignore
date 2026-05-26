@@ -1,0 +1,7 @@
+*.log
+.DS_Store
+.tools/
+Netlify-Dayanna-Corredor/
+Drive-Dayanna-Corredor-Portfolio/
+node_modules/
+.env
